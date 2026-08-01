@@ -1,10 +1,9 @@
 > "…devoted to making [people] brave and dignified and good in a time when they were poor and frightened…"
->
-> — John Steinbeck, *East of Eden*
+> <br>&emsp;&nbsp; — John Steinbeck, *East of Eden*
 
 # Dr. Luke Leisman
 
-Hello! I'm an astronomer, storyteller, and builder, interested in what data and code can do to help us make the world a braver, better, more dignified place. 
+Hello! I'm an **astronomer, storyteller, and builder, interested in what data and code can do to help us make the world a braver, better, more dignified place.** 
 My work ranges from academic professor to non-profit associate director to startup cofounder, but in all these jobs I end up working to turn large amounts of messy and biased data into meaningful results, and then translating complex technical work for non-technical audiences. 
 
 This account holds production code from a company I co-founded, a growing set of Chicago civic-data analyses, and eventually should have years of astronomy pipelines. I always want to know not just what the data is, but the story it's telling, both the lies we need to correct for, and the truth hiding there. 
@@ -14,7 +13,7 @@ This account holds production code from a company I co-founded, a growing set of
 ## What's here
 
 **Production code – [blanketbox_public](https://github.com/lukeleisman/blanketbox_public)**
-The public slice of ~13k lines running Blanket Box, the seven-machine retail company I co-founded: supplier price scraping, a customer-facing price app rebuilt every 30 minutes through GitHub Actions, scheduled restock and sales reports, and a verification script that reconciles vendor exports against our own inventory history. The financial pipeline – receipt OCR across seven supplier formats, bank-feed integration, payout math under test – lives in a private repo I'm glad to walk through.
+The public slice of ~13k lines running [Blanket Box](https://blanketboxvending.com/): supplier price scraping, a customer-facing price app rebuilt every 30 minutes through GitHub Actions, scheduled restock and sales reports, and a verification script that reconciles vendor exports against our own inventory history. The financial pipeline - receipt OCR across seven supplier formats, bank-feed integration, sales and inventory reports – lives in a private repo (reach out if you'd like to discuss/ collaborate on it).
 `Python · GitHub Actions · GitHub Pages · JS`
 
 **Civic data – a line of work I'm building**
@@ -50,10 +49,10 @@ Years of Python and IDL: HI survey pipelines, source extraction, custom photomet
 ## Toolkit
 
 **Expert:** Python · pandas, numpy, scipy, matplotlib/seaborn · geopandas · scikit-learn, statsmodels · git, GitHub Actions
-**Comfortable:** SQL · Jupyter · bash · REST APIs · Anthropic API and OCR pipelines · pytest
-**Familiar:** JavaScript · R · IDL (astronomy specific language I learned first) · WordPress, PHP maintenance
 
-**Methods I reach for:** difference-in-differences and quasi-experimental design, selection-bias correction, uncertainty propagation, hypothesis testing, train/test validation, longitudinal metric design, logic models and performance frameworks.
+**Comfortable:** SQL · Jupyter · bash · REST APIs · Anthropic API and OCR pipelines · pytest
+
+**Familiar:** JavaScript · R · IDL (astronomy specific language I learned first) · WordPress, PHP maintenance
 
 ---
 
