@@ -71,6 +71,6 @@ I want systems that work for everyone, and a little more dignity and hope in thi
 
 ## Reach out
 
-If you have questions or feedback about any analysis here, or if you'd like to collaborate or use something from a private repo, please reach out! We are better in community. Message me on LinkedIn and I'll get back to you.
+If you have questions or feedback about any analysis here, or if you'd like to collaborate or use something from a private repo, please reach out! We are better in community. Message me on LinkedIn, or email me at <a href="mailto:&#104;&#101;&#108;&#108;&#111;&#64;&#108;&#117;&#107;&#101;&#108;&#101;&#105;&#115;&#109;&#97;&#110;&#46;&#99;&#111;&#109;">&#104;&#101;&#108;&#108;&#111;&#64;&#108;&#117;&#107;&#101;&#108;&#101;&#105;&#115;&#109;&#97;&#110;&#46;&#99;&#111;&#109;</a>, and I'll get back to you.
 
 [LinkedIn](https://linkedin.com/in/lukeleisman) · [lukeleisman.com](https://lukeleisman.com) · [Galaxy Glasses](https://lukeleisman.substack.com)
