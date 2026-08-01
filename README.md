@@ -1,11 +1,13 @@
+> "…devoted to making [people] brave and dignified and good in a time when they were poor and frightened…"
+>
+> — John Steinbeck, *East of Eden*
+
 # Dr. Luke Leisman
 
 Hello! I'm an astronomer, storyteller, and builder, interested in what data and code can do to help us make the world a braver, better, more dignified place. 
 My work ranges from academic professor to non-profit associate director to startup cofounder, but in all these jobs I end up working to turn large amounts of messy and biased data into meaningful results, and then translating complex technical work for non-technical audiences. 
 
 This account holds production code from a company I co-founded, a growing set of Chicago civic-data analyses, and eventually should have years of astronomy pipelines. I always want to know not just what the data is, but the story it's telling, both the lies we need to correct for, and the truth hiding there. 
-
-📍 Chicago
 
 ---
 
@@ -18,8 +20,8 @@ The public slice of ~13k lines running Blanket Box, the seven-machine retail com
 **Civic data – a line of work I'm building**
 Two Chicago transit analyses so far, both on public data, both asking whether an intervention actually did what it was announced to do:
 
-- [chicago-divvy](https://github.com/lukeleisman/chicago-divvy) – Did CTA's $5 Ventra–Divvy credit move bike trips to 'L' stations? Trips classified by coordinate proximity to stations, seasonality netted out with a share-based outcome, members used as a within-system control. No detectable effect – and the writeup says how large an effect the design could have seen, so the null isn't oversold.
-- [cta-buses](https://github.com/lukeleisman/cta-buses) – Difference-in-differences on the 2025 Frequent Network rollout, with permutation tests, bootstrap CIs, and a dose-response check. In progress; the status section says plainly what's been checked and what hasn't.
+- [chicago-divvy](https://github.com/lukeleisman/chicago-divvy) – Did CTA's $5 Ventra–Divvy credit move bike trips to 'L' stations? Still a work in progress. What I have so far doesn't show a detectable effect, but this is a really small signal to be digging for. This repo should soon have interesting Divvy maps, usage by region, and other breakdowns.
+- [cta-buses](https://github.com/lukeleisman/cta-buses) – A work in progress looking at the 2025 Frequent Network rollout. It's tricky to figure out the proper normalization, but certainly very interesting. Initial analysis suggests increased frequency is at least helping ridership on the weekends, but there's lots to do yet.
 
 **Astronomy – not up yet**
 Years of Python and IDL: HI survey pipelines, source extraction, custom photometry on ~300 almost-dark galaxies. Cleaning it up for release.
@@ -35,7 +37,7 @@ Years of Python and IDL: HI survey pipelines, source extraction, custom photomet
 | [blanketbox_public](https://github.com/lukeleisman/blanketbox_public) | Public pipelines and live price app for Blanket Box Vending |
 | [chicago-divvy](https://github.com/lukeleisman/chicago-divvy) | Divvy × CTA analysis: station-adjacent bike trips, the Ventra pilot, bike infrastructure |
 | [cta-buses](https://github.com/lukeleisman/cta-buses) | CTA bus ridership and route analysis, starting with the Frequent Network rollout |
-| [lukeleisman.github.io](https://github.com/lukeleisman/lukeleisman.github.io) | Source for [lukeleisman.com](https://lukeleisman.com) |
+| [lukeleisman.github.io](https://github.com/lukeleisman/lukeleisman.github.io) | My tutoring site, moving to lukeleisman.com – to be replaced here with a data journalism site |
 | [github-help](https://github.com/lukeleisman/github-help) | Personal reference notes on git and GitHub workflows |
 
 **Private**
@@ -73,9 +75,3 @@ I want systems that work for everyone, and a little more dignity and hope in thi
 If you have questions or feedback about any analysis here, or if you'd like to collaborate or use something from a private repo, please reach out! We are better in community. Message me on LinkedIn and I'll get back to you.
 
 [LinkedIn](https://linkedin.com/in/lukeleisman) · [lukeleisman.com](https://lukeleisman.com) · [Galaxy Glasses](https://lukeleisman.substack.com)
-
----
-
-> "…devoted to making [people] brave and dignified and good in a time when they were poor and frightened…"
->
-> — John Steinbeck, *East of Eden*
