@@ -3,10 +3,11 @@
 
 # Dr. Luke Leisman
 
-Hello! I'm an **astronomer, storyteller, and builder, interested in what data and code can do to help us make the world a braver, better, more dignified place.** 
-My work ranges from academic professor to non-profit associate director to startup cofounder, but in all these jobs I end up working to turn large amounts of messy and biased data into meaningful results, and then translating complex technical work for non-technical audiences. 
+Hello! I'm an **astronomer, storyteller, and builder, interested in using data and code to make the world a braver, better, more dignified place.** 
 
-This account holds production code from a company I co-founded, a growing set of Chicago civic-data analyses, and eventually should have years of astronomy pipelines. I always want to know not just what the data is, but the story it's telling, both the lies we need to correct for, and the truth hiding there. 
+My work ranges from academic professor to non-profit associate director to startup cofounder, but in all these jobs I've worked to turn large amounts of messy and biased data into meaningful results, and then translating complex technical work for non-technical audiences. I always want to know not just what the data is, but the story it's telling, both the lies we need to correct for, and the truth hiding there. 
+
+This account holds backend code from a company I co-founded, a growing set of Chicago civic-data analyses, and eventually should have years of astronomy pipelines. 
 
 ---
 
@@ -17,10 +18,11 @@ The public slice of ~13k lines running [Blanket Box](https://blanketboxvending.c
 `Python · GitHub Actions · GitHub Pages · JS`
 
 **Civic data – a line of work I'm building**
-Two Chicago transit analyses so far, both on public data, both asking whether an intervention actually did what it was announced to do:
+I'm currently working on two analyses of Chicago data, with hopefully more to come in the future.
 
-- [chicago-divvy](https://github.com/lukeleisman/chicago-divvy) – Did CTA's $5 Ventra–Divvy credit move bike trips to 'L' stations? Still a work in progress. What I have so far doesn't show a detectable effect, but this is a really small signal to be digging for. This repo should soon have interesting Divvy maps, usage by region, and other breakdowns.
-- [cta-buses](https://github.com/lukeleisman/cta-buses) – A work in progress looking at the 2025 Frequent Network rollout. It's tricky to figure out the proper normalization, but certainly very interesting. Initial analysis suggests increased frequency is at least helping ridership on the weekends, but there's lots to do yet.
+- [cta-buses](https://github.com/lukeleisman/cta-buses) – This repository explores CTA bus ridership and service, understanding the available data and trends. More specifically, I would like to understand the extent to which the 2025 Frequent Network rollout lived up to its promises, and if it has had any impact on ridership. Establishing a causal relationship is likely impossible, but my hope is we can put some interesting constraints. Of course, it's tricky to figure out the proper normalization. A vibe coded initial analysis had some hints that increased frequency is at least helping ridership on the weekends, but we'll see if it stands to more rigorous analysis. **Status:** In progress. 
+- [chicago-divvy](https://github.com/lukeleisman/chicago-divvy) – This repository explores what Divvy ridership look like in the city, and then attempts to answer a specific question: Did CTA's $5 Ventra–Divvy credit move bike trips to 'L' stations? Still a work in progress. What I have so far doesn't show a detectable effect, but this is a really small signal to be digging for. This repo should soon have interesting Divvy maps, usage by region, and other breakdowns. **Status:** In progress.
+
 
 **Astronomy – not up yet**
 Years of Python and IDL: HI survey pipelines, source extraction, custom photometry on ~300 almost-dark galaxies. Cleaning it up for release.
