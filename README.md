@@ -7,7 +7,7 @@ Hello! I'm an **astronomer, storyteller, and builder, interested in using data a
 
 My work ranges from academic professor to non-profit associate director to startup cofounder, but in all these jobs I've worked to turn large amounts of messy and biased data into meaningful results, and then translating complex technical work for non-technical audiences. I always want to know not just what the data is, but the story it's telling, both the lies we need to correct for, and the truth hiding there. 
 
-This account holds backend code from a company I co-founded, a growing set of Chicago civic-data analyses, and eventually should have years of astronomy pipelines. 
+This account holds backend code from a company I co-founded, a live Chicago City Council dashboard and a growing set of Chicago civic-data analyses, and eventually should have years of astronomy pipelines. 
 
 ---
 
@@ -17,7 +17,11 @@ This account holds backend code from a company I co-founded, a growing set of Ch
 The public slice of ~13k lines running [Blanket Box](https://blanketboxvending.com/): supplier price scraping, a customer-facing price app rebuilt every 30 minutes through GitHub Actions, scheduled restock and sales reports, and a verification script that reconciles vendor exports against our own inventory history. The financial pipeline - receipt OCR across seven supplier formats, bank-feed integration, sales and inventory reports – lives in a private repo (reach out if you'd like to discuss/ collaborate on it).
 `Python · GitHub Actions · GitHub Pages · JS`
 
-**Civic data – a line of work I'm building**
+**Civic data – [Chicago City Council dashboard](https://lukeleisman.com/chicago-city-council/)** ([chicago_council](https://github.com/lukeleisman/chicago_council))
+An interactive map of the 2023–2027 council giving a view into each ward, alderperson, and how they vote. Pulling data from the City Clerk's eLMS API, it maps each alder's vote on split roll calls, alder information (including absences and time on council), and also includes ward overlays (e.g. community areas, schools, parks, L lines, etc.). It is refreshed automatically twice a week through GitHub Actions, and cross-checked against DataMade's council scrapers.
+`Python · pandas · geopandas · JavaScript · GitHub Actions · GitHub Pages`
+
+**Civic data – more Chicago analyses**
 I'm currently working on two analyses of Chicago data, with hopefully more to come in the future.
 
 - [cta-buses](https://github.com/lukeleisman/cta-buses) – This repository explores CTA bus ridership and service, understanding the available data and trends. More specifically, I would like to understand the extent to which the 2025 Frequent Network rollout lived up to its promises, and if it has had any impact on ridership. Establishing a causal relationship is likely impossible, but my hope is we can put some interesting constraints. Of course, it's tricky to figure out the proper normalization. A vibe coded initial analysis had some hints that increased frequency is at least helping ridership on the weekends, but we'll see if it stands to more rigorous analysis. **Status:** In progress. 
@@ -36,15 +40,18 @@ Years of Python and IDL: HI survey pipelines, source extraction, custom photomet
 | Repo | What it is |
 |---|---|
 | [blanketbox_public](https://github.com/lukeleisman/blanketbox_public) | Public pipelines and live price app for Blanket Box Vending |
+| [chicago_council](https://github.com/lukeleisman/chicago_council) | Chicago City Council dashboard: ward map, alder info, and roll-call votes |
 | [chicago-divvy](https://github.com/lukeleisman/chicago-divvy) | Divvy × CTA analysis: station-adjacent bike trips, the Ventra pilot, bike infrastructure |
 | [cta-buses](https://github.com/lukeleisman/cta-buses) | CTA bus ridership and route analysis, starting with the Frequent Network rollout |
-| [lukeleisman.github.io](https://github.com/lukeleisman/lukeleisman.github.io) | My tutoring site, moving to lukeleisman.com – to be replaced here with a data journalism site |
+| [lukeleisman.github.io](https://github.com/lukeleisman/lukeleisman.github.io) | My old tutoring site, now superseded by [lukeleisman.com](https://lukeleisman.com) |
 | [github-help](https://github.com/lukeleisman/github-help) | Personal reference notes on git and GitHub workflows |
 
 **Private**
 
 `blanketbox` – the full backend for Blanket Box Vending, and the largest thing I've built. Receipt intake and parsing across supplier formats, bank-feed reconciliation through Plaid, profit-margin and cash-flow analysis, supplier catalog scraping and matching, partnership tax prep, and an automated monthly PDF sales report that drives what we stock and where the machines go. Closed because it runs on live financial and vendor data – happy to walk through the code or the architecture with anyone interested.
 `Python · Jupyter · pandas · Plaid · GitHub Actions`
+
+Other private repos include several works in progress, from a Chicago aldermanic election information guide to a rent-vs-buy housing model that runs different Chicago options across thousands of sampled economic futures. My private repos also contain the source for lukeleisman.com (which includes a Python site generator, custom templates and themes, and GitHub Actions deployment over FTPS to my web host, with a staging site for review).
 
 ---
 
@@ -64,7 +71,7 @@ I'm interested in understanding the world along with others, and love breaking d
 
 - **[Banjo Astro After Dark](https://banjoastroafterdark.com)** – songwriters and astronomers on the same Chicago stage, 50–70 people a night, plus songwriting workshops on wonder and meaning in the universe. I co-organize, present, and play.
 - **[Galaxy Glasses](https://lukeleisman.substack.com)** – essays every other week on science and meaning, for people who don't read papers.
-- **[lukeleisman.com](https://lukeleisman.com)** – talks, workshops, and teaching.
+- **[lukeleisman.com](https://lukeleisman.com)** – recently rebuilt from scratch: talks and events, workshops and classes, writing, and the [Chicago City Council dashboard](https://lukeleisman.com/chicago-city-council/).
 - **Streets and transit** – Better Streets Chicago, Active Transportation Alliance, and neighborhood organizing in West Humboldt Park for crosswalks and traffic calming on Grand Ave.
 
 I want systems that work for everyone, and a little more dignity and hope in this beautiful and terrifying universe.
