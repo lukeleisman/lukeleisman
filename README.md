@@ -21,6 +21,10 @@ The public slice of ~13k lines running [Blanket Box](https://blanketboxvending.c
 An interactive map of the 2023–2027 council giving a view into each ward, alderperson, and how they vote. Pulling data from the City Clerk's eLMS API, it maps each alder's vote on split roll calls, alder information (including absences and time on council), and also includes ward overlays (e.g. community areas, schools, parks, L lines, etc.). It is refreshed automatically twice a week through GitHub Actions, and cross-checked against DataMade's council scrapers.
 `Python · pandas · geopandas · JavaScript · GitHub Actions · GitHub Pages`
 
+**Civic data – [Chicago 2027 candidates](https://lukeleisman.com/chicago-2027-candidates/)** ([election_candidate_info](https://github.com/lukeleisman/election_candidate_info))
+Who's running in Chicago's February 2027 municipal election (Mayor, Clerk, Treasurer, all 50 wards, and the Police District Councils), built from the Board of Elections' filing reports. It tracks who is still on the ballot and where each campaign's money comes from, using Illinois State Board of Elections filings. Refreshed automatically through GitHub Actions.
+`Python · pandas · JavaScript · GitHub Actions · GitHub Pages`
+
 **Civic data – more Chicago analyses**
 I'm currently working on two analyses of Chicago data, with hopefully more to come in the future.
 
@@ -41,6 +45,7 @@ Years of Python and IDL: HI survey pipelines, source extraction, custom photomet
 |---|---|
 | [blanketbox_public](https://github.com/lukeleisman/blanketbox_public) | Public pipelines and live price app for Blanket Box Vending |
 | [chicago_council](https://github.com/lukeleisman/chicago_council) | Chicago City Council dashboard: ward map, alder info, and roll-call votes |
+| [election_candidate_info](https://github.com/lukeleisman/election_candidate_info) | Chicago 2027 election: candidates, ballot status, and campaign funding |
 | [chicago-divvy](https://github.com/lukeleisman/chicago-divvy) | Divvy × CTA analysis: station-adjacent bike trips, the Ventra pilot, bike infrastructure |
 | [cta-buses](https://github.com/lukeleisman/cta-buses) | CTA bus ridership and route analysis, starting with the Frequent Network rollout |
 | [lukeleisman.github.io](https://github.com/lukeleisman/lukeleisman.github.io) | My old tutoring site, now superseded by [lukeleisman.com](https://lukeleisman.com) |
@@ -51,7 +56,7 @@ Years of Python and IDL: HI survey pipelines, source extraction, custom photomet
 `blanketbox` – the full backend for Blanket Box Vending, and the largest thing I've built. Receipt intake and parsing across supplier formats, bank-feed reconciliation through Plaid, profit-margin and cash-flow analysis, supplier catalog scraping and matching, partnership tax prep, and an automated monthly PDF sales report that drives what we stock and where the machines go. Closed because it runs on live financial and vendor data – happy to walk through the code or the architecture with anyone interested.
 `Python · Jupyter · pandas · Plaid · GitHub Actions`
 
-Other private repos include several works in progress, from a Chicago aldermanic election information guide to a rent-vs-buy housing model that runs different Chicago options across thousands of sampled economic futures. My private repos also contain the source for lukeleisman.com (which includes a Python site generator, custom templates and themes, and GitHub Actions deployment over FTPS to my web host, with a staging site for review).
+Other private repos include several works in progress, such as a rent-vs-buy housing model that runs different Chicago options across thousands of sampled economic futures. My private repos also contain the source for lukeleisman.com (which includes a Python site generator, custom templates and themes, and GitHub Actions deployment over FTPS to my web host, with a staging site for review).
 
 ---
 
